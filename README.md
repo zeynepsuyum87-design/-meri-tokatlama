@@ -1,0 +1,2 @@
+# -meri-tokatlama
+ömeri tokatla
